@@ -38,6 +38,25 @@ Las etapas abiertas son **En preparación**, **Enviada** y **En revisión**. Si 
 
 **Vencida** indica que pasó la fecha de seguimiento. La vigencia del precio se verifica en la propuesta original. Si el cliente pide que dejen de contactarlo, detén el seguimiento y registra esa decisión para el equipo. La hoja no bloquea comunicaciones.
 
+## ¿A quién le contestas primero?
+
+Son las nueve y tienes cinco cotizaciones en la bandeja. Quedó una llamada pendiente de ayer y acaba de llegar una pregunta sobre el armado de un pedido. ¿Por dónde empiezas?
+
+[Resuelve los cinco casos ficticios en tu celular](https://hilo.teamprobus.com/reto/) o [descarga el ejercicio en PDF](https://hilo.teamprobus.com/reto/reto-cinco-cotizaciones.pdf). Si lo hacen en parejas, impriman la primera página y guarden la segunda para comparar sus respuestas.
+
+<details>
+<summary>Ver la respuesta y probarla en la fila 9</summary>
+
+Contesta primero el correo de **C-23**. La propuesta confirma que el precio incluye el armado. Aunque el seguimiento sea mañana, ya tienes la respuesta.
+
+1. En una copia en blanco, escribe **C-23** en B9, elige **Enviada** en D9 y anota la fecha de mañana en G9.
+2. Recalcula la hoja. En H9 aparece **Próxima** porque la fórmula solo revisa el folio, la etapa y la fecha. No lee el correo.
+3. Imagina que ya respondiste. En F9 escribe «Ya confirmé que el precio incluye el armado. Revisar si aún hace falta contactar al cliente mañana». Ajusta la fecha según lo que acuerden.
+
+¿Y la llamada de **C-21**? Aunque aparezca **Vencida**, la compradora pidió que ya no la contactes. Cancela la llamada, registra la baja y avisa al equipo. La hoja por sí sola no impide que alguien le llame.
+
+</details>
+
 ## Para el cambio de turno
 
 Antes de salir, lee el próximo paso sin abrir el chat. ¿La persona que recibe la cuenta sabe qué debe confirmar, con quién y para cuándo? Si solo dice «dar seguimiento», reemplázalo por una acción concreta. Para practicar en parejas, usa el [ejercicio imprimible de 15 minutos](https://hilo.teamprobus.com/taller/) con datos ficticios.
