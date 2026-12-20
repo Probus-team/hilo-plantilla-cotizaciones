@@ -40,6 +40,8 @@ Las etapas abiertas son **En preparación**, **Enviada** y **En revisión**. Si 
 
 ## ¿A quién le contestas primero?
 
+**Para dirigir el taller sin conexión**, [descarga el paquete completo de 15 minutos (.zip)](https://github.com/Probus-team/hilo-plantilla-cotizaciones/releases/download/v1.0.0/taller-cotizaciones-sin-conexion.zip). Extrae los cinco archivos en la misma carpeta y abre **ABRE-PRIMERO.html**. Incluye las diapositivas, el reto imprimible, la hoja de revisión y la plantilla en blanco. Practiquen en una copia con datos ficticios.
+
 Son las nueve y tienes cinco cotizaciones en la bandeja. Quedó una llamada pendiente de ayer y acaba de llegar una pregunta sobre el armado de un pedido. ¿Por dónde empiezas?
 
 [Resuelve los cinco casos ficticios en tu celular](https://hilo.teamprobus.com/reto/) o [descarga el ejercicio en PDF](https://hilo.teamprobus.com/reto/reto-cinco-cotizaciones.pdf). Si lo hacen en parejas, impriman la primera página y guarden la segunda para comparar sus respuestas.
