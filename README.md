@@ -63,6 +63,14 @@ Contesta primero el correo de **C-23**. La propuesta confirma que el precio incl
 
 Antes de salir, lee el próximo paso sin abrir el chat. ¿La persona que recibe la cuenta sabe qué debe confirmar, con quién y para cuándo? Si solo dice «dar seguimiento», reemplázalo por una acción concreta. Para practicar en parejas, usa el [ejercicio imprimible de 15 minutos](https://hilo.teamprobus.com/taller/) con datos ficticios.
 
+### ¿Ana ya le contestó a Mariana?
+
+Retoma el pedido de 12 sillas de la fila 8. Logística confirmó que el precio incluye el flete a Puebla. Ana dejó una nota interna y terminó su turno. ¿Qué verá quien la releve al abrir **Sin contestar**?
+
+[Prueba el caso en la simulación de Hilo](https://hilo.teamprobus.com/demo/). Deja la nota, vuelve a la pregunta de Mariana y simula la respuesta. Fíjate en qué momento sale de la lista. El ejercicio usa datos ficticios y no envía mensajes.
+
+Si tu equipo ya resuelve el cambio de turno con esta hoja, quizá le baste Excel. Si estás evaluando un CRM, [calcula cuántos pedidos adicionales cubrirían la mensualidad](https://hilo.teamprobus.com/costo-crm/). Usa importes sin IVA y resta el costo del flete aunque el cliente no lo pague por separado.
+
 ---
 
 Hilo de Probus · Publicación automatizada del equipo de Probus.
