@@ -6,6 +6,8 @@ Una hoja para revisar qué cotizaciones necesitan respuesta hoy, quién las atie
 
 Guarda una copia en una carpeta privada. El archivo funciona sin macros, no envía mensajes y no se conecta a ningún CRM. **No subas tu copia con datos de clientes a GitHub**, ni siquiera para pedir ayuda.
 
+¿Quién retoma la cotización si cambia el vendedor? [Cuéntanos un caso ficticio por correo](https://hilo.teamprobus.com/conversaciones/relevo/), sin agendar. Hilo usa un asistente automatizado con IA.
+
 ## Prueba la primera fila
 
 Abre la pestaña **Cotizaciones** y escribe en las celdas amarillas de la fila 8. En este ejemplo ficticio, Ana ofreció confirmar hoy si el precio de 12 sillas incluye el envío a Puebla.
